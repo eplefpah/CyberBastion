@@ -1,0 +1,6 @@
+{
+  "name": "CyberBastion",
+  "description": "Jeu mobile multijoueur tactique de cybersécurité avec bases isométriques, cartes Attaque/Défense et référentiel MITRE ATT&CK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

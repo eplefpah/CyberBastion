@@ -1,0 +1,20 @@
+{
+  "profiles": {},
+  "pseudoIndex": {},
+  "pinHashes": {},
+  "reports": [],
+  "bugBounties": [],
+  "adminConfig": {
+    "seasonName": "Saison 1 · Bastions & Télémétrie",
+    "announcement": "Construisez votre base persistante, pillez les bastions adverses et maîtrisez les 24 tactiques MITRE ATT&CK.",
+    "weeklyChallenge": "Défi de la semaine : Terminer les chapitres 1 à 4 avec Disponibilité >= 90 %.",
+    "creditMultiplier": 1,
+    "prepDurationSec": 35,
+    "assaultDurationSec": 90,
+    "harvestCooldownMinutes": 300,
+    "hintStepMinutes": 10,
+    "progressiveChapters": true,
+    "allowPublicRaids": true
+  },
+  "adminPasscodeHash": null
+}
